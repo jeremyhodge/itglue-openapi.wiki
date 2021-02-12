@@ -3,14 +3,14 @@
 ---
 
 There are three primary versions of the files currently. An Experimental, Development, and Stable version. Eventually this will be merged into a single file, with Git branches covering the different elements.
->
-> In general Endpoints will move from Experimental > Development > Stable as they are developed.
->
-> BUT AS ALWAYS:
->
-> **AS-IS AND NO WARRANTY - USE AT YOUR OWN RISK!**
->
-> For API  support, contact IT Glue directly. 
+
+In general Endpoints will move from Experimental > Development > Stable as they are developed.
+
+BUT AS ALWAYS:
+
+**AS-IS AND NO WARRANTY - USE AT YOUR OWN RISK!**
+
+For API  support, contact IT Glue directly. 
 
 <hr>
 <p>&copy; 2021 ZetaOne, Inc.<br />
