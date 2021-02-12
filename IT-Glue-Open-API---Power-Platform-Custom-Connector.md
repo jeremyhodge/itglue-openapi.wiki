@@ -2,8 +2,7 @@
 # Power Platform Custom Connector for IT Glue
 ---
 
-
-> This is the DEVELOPMENT BRANCH of this implementation. Endpoints in this branch are under development and should be considered more stable than the experimental branch, but full functionality or usability is not guaranteed.
+There are three primary versions of the files currently. An Experimental, Development, and Stable version. Eventually this will be merged into a single file, with Git branches covering the different elements.
 >
 > In general Endpoints will move from Experimental > Development > Stable as they are developed.
 >
