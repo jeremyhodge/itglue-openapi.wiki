@@ -12,11 +12,11 @@ BUT AS ALWAYS:
 
 For API  support, contact IT Glue directly. 
 
-<hr>
-<p>&copy; 2021 ZetaOne, Inc.<br />
-Author: Jeremy G Hodge<br />
+---
+&copy; 2021 ZetaOne, Inc.
+Author: Jeremy G Hodge
 <a href="mailto:jeremy.hodge@zetaone.com">jeremy.hodge@zetaone.com</a>
-</p>
+
 
 Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0
 
