@@ -21,4 +21,4 @@ None.
 
 
 ### Additional References
-- [IT Glue Developer Documentation for the GET /domains API Endpoint](http://api.itglue.com/developer#flexible-asset-types-index)
+- [IT Glue Developer Documentation for the GET /flexible-asset-types API Endpoint](http://api.itglue.com/developer#flexible-asset-types-index)
