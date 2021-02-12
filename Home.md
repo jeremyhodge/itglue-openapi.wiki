@@ -1,7 +1,6 @@
-
-<img src="" alt="IT Glue Logo" align=right width=75/>
-<h1>Power Platform Custom Connector for IT Glue</h1>
-<hr>
+![](https://github.com/jeremyhodge/itglue-openapi/blob/master/docs/assets/images/ITG_Icon.png?raw=true)
+# Power Platform Custom Connector for IT Glue
+---
 
 
 > This is the DEVELOPMENT BRANCH of this implementation. Endpoints in this branch are under development and should be considered more stable than the experimental branch, but full functionality or usability is not guaranteed.
