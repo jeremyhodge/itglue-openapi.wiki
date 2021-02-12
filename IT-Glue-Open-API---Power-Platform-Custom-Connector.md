@@ -2,9 +2,18 @@
 # Power Platform Custom Connector for IT Glue
 
 
-There are three primary versions of the files currently. An Experimental, Development, and Stable version. Eventually this will be merged into a single file, with Git branches covering the different elements.
+There are three files each representing the current state of development of the endpoints found therein; an Experimental, Development, and Stable version. Eventually these will be merged into a single file, with Git branches covering the staging / versioning of the different endpoints.
 
 In general Endpoints will move from Experimental > Development > Stable as they are developed.
+
+### Experimental
+The EXPERIMENTAL BRANCH has had minimal development are probably broken and may not work, may cause unexpected results, including but not limited to the accidental deletion of all your mom's data, panic inducing hot flashes, general malevolence, and world-ending split ends in your hair.
+
+### Development
+The DEVELOPMENT BRANCH has had considerably more development and should be considered more stable than the experimental branch, but full functionality or usability is not guaranteed.
+
+### Stable
+The endpoints in the STABLE BRANCH are considered released and stable with full functionality and documentation, and have been fairly well tested and should work without issue. 
 
 BUT AS ALWAYS:
 
