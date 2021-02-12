@@ -1,15 +1,12 @@
 # List Domains
 
-![List Domains Action](../../assets/images/List-Domains.png)
+![List Domains Action](https://github.com/jeremyhodge/itglue-openapi/blob/master/docs/assets/images/List-Domains.png?raw=true)
 
 ### Description
 Returns a list of domains for all organizations or for a specified organization.
 
-
-
 ### Important Parameters
 None.
-
 
 ### Advanced Parameters
 | Parameter Name | Description | Required | Acceptable Values |
