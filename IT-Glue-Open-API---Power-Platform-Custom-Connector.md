@@ -1,6 +1,6 @@
 ![](https://github.com/jeremyhodge/itglue-openapi/blob/master/docs/assets/images/ITG_Icon.png?raw=true)
 # Power Platform Custom Connector for IT Glue
----
+
 
 There are three primary versions of the files currently. An Experimental, Development, and Stable version. Eventually this will be merged into a single file, with Git branches covering the different elements.
 
