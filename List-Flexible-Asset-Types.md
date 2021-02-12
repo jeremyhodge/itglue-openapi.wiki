@@ -1,5 +1,4 @@
-
-![List Domains Action](../../assets/images/List_Flexible_Asset_Types.png)
+![List Domains Action](https://github.com/jeremyhodge/itglue-openapi/blob/master/docs/assets/images/List_Flexible_Asset_Types.png?raw=true)
 
 ### Description
 Returns a list of flexible asset types in your account.
