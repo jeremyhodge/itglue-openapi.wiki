@@ -1,4 +1,5 @@
-![](https://github.com/jeremyhodge/itglue-openapi/blob/master/docs/assets/images/ITG_Icon.png?raw=true)
+![ZetaOne Logo](https://github.com/jeremyhodge/itglue-openapi/blob/master/docs/assets/images/ZO_Block_logo.png?raw=true)
+![IT Glue Logo](https://github.com/jeremyhodge/itglue-openapi/blob/master/docs/assets/images/ITG_Icon.png?raw=true)
 # Power Platform Custom Connector for IT Glue
 
 
