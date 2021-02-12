@@ -1,4 +1,4 @@
-![List Domains Action](https://github.com/jeremyhodge/itglue-openapi/blob/master/docs/assets/images/<<INSERT EXAMPLE IMAGE NAME>.png?raw=true)
+![List Domains Action](https://github.com/jeremyhodge/itglue-openapi/blob/master/docs/assets/images/-INSERT_EXAMPLE_IMAGE_NAME-.png?raw=true)
 
 ### Description
 Action description...
