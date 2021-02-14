@@ -5,6 +5,8 @@
 ##### Configuration Types
 * [List Configuration Types](https://github.com/jeremyhodge/itglue-openapi/wiki/List-Configuration-Types)
 * [Get a Configuration Type](https://github.com/jeremyhodge/itglue-openapi/wiki/Get-a-Configuration-Type)
+* [Create a Configuration Type](https://github.com/jeremyhodge/itglue-openapi/wiki/Get-a-Configuration-Type)
+* [Update a Configuration Type](https://github.com/jeremyhodge/itglue-openapi/wiki/Update-a-Configuration-Type)
 
 ##### Domains
 * [List Domains](https://github.com/jeremyhodge/itglue-openapi/wiki/List-Domains)
