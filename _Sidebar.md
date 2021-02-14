@@ -2,6 +2,10 @@
 * [List Countries](https://github.com/jeremyhodge/itglue-openapi/wiki/List-Countries)
 * [Get a Country](https://github.com/jeremyhodge/itglue-openapi/wiki/Get-Country)
 
+##### Configuration Types
+* [List Configuration Types](https://github.com/jeremyhodge/itglue-openapi/wiki/List-Configuration-Types)
+* [Get a Configuration Type](https://github.com/jeremyhodge/itglue-openapi/wiki/Get-a-Configuration-Type)
+
 ##### Domains
 * [List Domains](https://github.com/jeremyhodge/itglue-openapi/wiki/List-Domains)
 
