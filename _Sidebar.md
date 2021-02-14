@@ -15,3 +15,4 @@
 * [Pagination](https://github.com/jeremyhodge/itglue-openapi/wiki/Tutorial:-List-Flexible-Asset-Types,-Paging-Example,-and-Accessing-Included-Items)
 * [Working with Expanded Results](https://github.com/jeremyhodge/itglue-openapi/wiki/Tutorial:-List-Flexible-Asset-Types,-Paging-Example,-and-Accessing-Included-Items)
 * [Performing a List Operation](https://github.com/jeremyhodge/itglue-openapi/wiki/Tutorial:-List-Flexible-Asset-Types,-Paging-Example,-and-Accessing-Included-Items)
+* [Referencing Outputs between Actions](https://github.com/jeremyhodge/itglue-openapi/wiki/Tutorial:-Referencing-Outputs-between-Actions)
