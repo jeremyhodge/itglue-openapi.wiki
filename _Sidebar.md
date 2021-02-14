@@ -1,27 +1,28 @@
-* Countries
-** [List Countries](https://github.com/jeremyhodge/itglue-openapi/wiki/List-Countries)
-** [Get a Country](https://github.com/jeremyhodge/itglue-openapi/wiki/Get-Country)
-
-##### Configuration Types
-* [List Configuration Types](https://github.com/jeremyhodge/itglue-openapi/wiki/List-Configuration-Types)
-* [Get a Configuration Type](https://github.com/jeremyhodge/itglue-openapi/wiki/Get-a-Configuration-Type)
-* [Create a Configuration Type](https://github.com/jeremyhodge/itglue-openapi/wiki/Get-a-Configuration-Type)
-* [Update a Configuration Type](https://github.com/jeremyhodge/itglue-openapi/wiki/Update-a-Configuration-Type)
-
-##### Domains
-* [List Domains](https://github.com/jeremyhodge/itglue-openapi/wiki/List-Domains)
-
-##### Flexible Asset Fields
-* [List Flexible Asset Fields](https://github.com/jeremyhodge/itglue-openapi/wiki/List-Flexible-Asset-Fields)
-
-##### Flexible Asset Types
-* [List Flexible Asset Types](https://github.com/jeremyhodge/itglue-openapi/wiki/List-Flexible-Asset-Types)
-* [Get a Flexible Asset Type](https://github.com/jeremyhodge/itglue-openapi/wiki/Get-a-Flexible-Asset-Type)
-* [Create a Flexible Asset Type](https://github.com/jeremyhodge/itglue-openapi/wiki/Create-a-Flexible-Asset-Type)
-* [Update a Flexible Asset Type](https://github.com/jeremyhodge/itglue-openapi/wiki/Update-a-Flexible-Asset-Type)
-
-##### Tutorials
-* [Pagination](https://github.com/jeremyhodge/itglue-openapi/wiki/Tutorial:-List-Flexible-Asset-Types,-Paging-Example,-and-Accessing-Included-Items)
-* [Working with Expanded Results](https://github.com/jeremyhodge/itglue-openapi/wiki/Tutorial:-List-Flexible-Asset-Types,-Paging-Example,-and-Accessing-Included-Items)
-* [Performing a List Operation](https://github.com/jeremyhodge/itglue-openapi/wiki/Tutorial:-List-Flexible-Asset-Types,-Paging-Example,-and-Accessing-Included-Items)
-* [Referencing Outputs between Actions](https://github.com/jeremyhodge/itglue-openapi/wiki/Tutorial:-Referencing-Outputs-between-Actions)
+<details><summary>Countries</summary><ul>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/List-Countries">List Countries</a></li>
+<li><a href=""https://github.com/jeremyhodge/itglue-openapi/wiki/Get-Country">Get a Country</a></li>
+</ul></details>
+<details><summary>Configuration Types</summary><ul>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/List-Configuration-Types"> List Configuration Types </a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Get-a-Configuration-Type"> Get a Configuration Type </a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Get-a-Configuration-Type"> Create a Configuration Type </a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Update-a-Configuration-Type"> Update a Configuration Type </a></li>
+</ul></details>
+<details><summary> Domains </summary><ul>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/List-Domains"> List Domains </a></li>
+</ul></details>
+<details><summary> Flexible Asset Fields </summary><ul>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/List-Flexible-Asset-Fields"> List Flexible Asset Fields </a></li>
+</ul></details>
+<details><summary> Flexible Asset Types </summary><ul>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/List-Flexible-Asset-Types"> List Flexible Asset Types </a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Get-a-Flexible-Asset-Type"> Get a Flexible Asset Type </a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Create-a-Flexible-Asset-Type"> Create a Flexible Asset Type </a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Update-a-Flexible-Asset-Type"> Update a Flexible Asset Type </a></li>
+</ul></details>
+<details><summary> Tutorials </summary><ul>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Tutorial:-List-Flexible-Asset-Types,-Paging-Example,-and-Accessing-Included-Items"> Pagination </a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Tutorial:-List-Flexible-Asset-Types,-Paging-Example,-and-Accessing-Included-Items"> Working with Expanded Results </a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Tutorial:-List-Flexible-Asset-Types,-Paging-Example,-and-Accessing-Included-Items"> Performing a List Operation/a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Tutorial:-Referencing-Outputs-between-Actions"> Referencing Outputs between Actions </a></li>
+</ul></details>
