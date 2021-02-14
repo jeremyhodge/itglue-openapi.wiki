@@ -1,6 +1,6 @@
-##### Countries
-* [List Countries](https://github.com/jeremyhodge/itglue-openapi/wiki/List-Countries)
-* [Get a Country](https://github.com/jeremyhodge/itglue-openapi/wiki/Get-Country)
+* Countries
+** [List Countries](https://github.com/jeremyhodge/itglue-openapi/wiki/List-Countries)
+** [Get a Country](https://github.com/jeremyhodge/itglue-openapi/wiki/Get-Country)
 
 ##### Configuration Types
 * [List Configuration Types](https://github.com/jeremyhodge/itglue-openapi/wiki/List-Configuration-Types)
