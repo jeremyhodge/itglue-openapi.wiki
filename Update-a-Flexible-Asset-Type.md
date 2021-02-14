@@ -1,4 +1,4 @@
-![List Domains Action](https://github.com/jeremyhodge/itglue-openapi/blob/master/docs/assets/images/-INSERT_EXAMPLE_IMAGE_NAME-.png?raw=true)
+![Update a Flexible Asset Type](https://github.com/jeremyhodge/itglue-openapi/blob/master/docs/assets/images/Update_a_Flexible_Asset_Type.png?raw=true)
 
 ### Description
 Action description...
