@@ -1,6 +1,6 @@
 ##### Countries
-* List Countries
-* Get Country
+* [List Countries](https://github.com/jeremyhodge/itglue-openapi/wiki/List-Countries)
+* [Get a Country](https://github.com/jeremyhodge/itglue-openapi/wiki/Get-Country)
 
 ##### Domains
 * [List Domains](https://github.com/jeremyhodge/itglue-openapi/wiki/List-Domains)
