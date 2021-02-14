@@ -1,4 +1,4 @@
-![List Domains Action](https://github.com/jeremyhodge/itglue-openapi/blob/master/docs/assets/images/-INSERT_EXAMPLE_IMAGE_NAME-.png?raw=true)
+![Get a Flexible Asset Type](https://github.com/jeremyhodge/itglue-openapi/blob/master/docs/assets/images/Get_a_Flexible_Asset_Type.png?raw=true)
 
 ### Description
 Returns the details of an existing flexible asset type.
