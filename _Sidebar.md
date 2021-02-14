@@ -2,7 +2,7 @@
 * [List Domains](https://github.com/jeremyhodge/itglue-openapi/wiki/List-Domains)
 
 ##### Flexible Asset Types
-* [List Flexible Asset Types](https://github.com/jeremyhodge/itglue-openapi/wiki/List-Flexible-Asset-Fields)
+* [List Flexible Asset Types](https://github.com/jeremyhodge/itglue-openapi/wiki/List-Flexible-Asset-Types)
 * [Get a Flexible Asset Type](https://github.com/jeremyhodge/itglue-openapi/wiki/Get-a-Flexible-Asset-Type)
 * [Create a Flexible Asset Type](https://github.com/jeremyhodge/itglue-openapi/wiki/Create-a-Flexible-Asset-Type)
 * [Update a Flexible Asset Type](https://github.com/jeremyhodge/itglue-openapi/wiki/Update-a-Flexible-Asset-Type)
