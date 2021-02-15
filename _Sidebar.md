@@ -20,6 +20,12 @@
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Create-a-Flexible-Asset-Type">Create a Flexible Asset Type</a></li>
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Update-a-Flexible-Asset-Type">Update a Flexible Asset Type</a></li>
 </ul></details>
+<details><summary>Organizations</summary><ul>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/List-Organizations">List Organizations</a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Get-an-Organization">Get an Organization</a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Create-an-Organization">Create an Organization</a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Update-an-Organization">Update an Organization</a></li>
+</ul></details>
 <details><summary>Organization Statuses</summary><ul>
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/List-Organization-Statuses">List Organization Statuses</a></li>
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Get-an-Organization-Status">Get an Organization Status</a></li>
