@@ -21,10 +21,10 @@
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Update-a-Flexible-Asset-Type">Update a Flexible Asset Type</a></li>
 </ul></details>
 <details><summary>Organization Types</summary><ul>
-<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/List-Organization-Types">List Configuration Types </a></li>
-<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Get-an-Organization-Type">Get a Configuration Type </a></li>
-<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Create-an-Organization-Type">Create a Configuration Type </a></li>
-<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Update-a-Configuration-Type">Update a Configuration Type </a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/List-Organization-Types">List Organization Types </a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Get-an-Organization-Type">Get a Organization Type </a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Create-an-Organization-Type">Create a Organization Type </a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Update-a-Configuration-Type">Update a Organization Type </a></li>
 </ul></details>
 <details><summary>Tutorials</summary><ul>
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Tutorial:-List-Flexible-Asset-Types,-Paging-Example,-and-Accessing-Included-Items">Pagination</a></li>
