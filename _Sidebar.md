@@ -5,7 +5,7 @@
 <details><summary>Configuration Types</summary><ul>
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/List-Configuration-Types"> List Configuration Types </a></li>
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Get-a-Configuration-Type"> Get a Configuration Type </a></li>
-<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Get-a-Configuration-Type"> Create a Configuration Type </a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Create-a-Configuration-Type"> Create a Configuration Type </a></li>
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Update-a-Configuration-Type"> Update a Configuration Type </a></li>
 </ul></details>
 <details><summary> Domains </summary><ul>
@@ -20,6 +20,13 @@
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Create-a-Flexible-Asset-Type"> Create a Flexible Asset Type </a></li>
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Update-a-Flexible-Asset-Type"> Update a Flexible Asset Type </a></li>
 </ul></details>
+<details><summary>Organization Types</summary><ul>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/List-Organization-Types"> List Configuration Types </a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Get-an-Organization-Type"> Get a Configuration Type </a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Create-an-Organization-Type"> Create a Configuration Type </a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Update-a-Configuration-Type"> Update a Configuration Type </a></li>
+</ul></details>
+
 <details><summary> Tutorials </summary><ul>
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Tutorial:-List-Flexible-Asset-Types,-Paging-Example,-and-Accessing-Included-Items"> Pagination </a></li>
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Tutorial:-List-Flexible-Asset-Types,-Paging-Example,-and-Accessing-Included-Items"> Working with Expanded Results </a></li>
