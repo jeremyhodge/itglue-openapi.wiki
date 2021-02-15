@@ -20,11 +20,17 @@
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Create-a-Flexible-Asset-Type">Create a Flexible Asset Type</a></li>
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Update-a-Flexible-Asset-Type">Update a Flexible Asset Type</a></li>
 </ul></details>
+<details><summary>Organization Statuses</summary><ul>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/List-Organization-Statuses">List Organization Statuses</a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Get-an-Organization-Status">Get an Organization Status</a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Create-an-Organization-Status">Create an Organization Statuses</a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Update-an-Organization-Status">Update an Organization Statuses</a></li>
+</ul></details>
 <details><summary>Organization Types</summary><ul>
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/List-Organization-Types">List Organization Types </a></li>
-<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Get-an-Organization-Type">Get a Organization Type </a></li>
-<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Create-an-Organization-Type">Create a Organization Type </a></li>
-<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Update-a-Configuration-Type">Update a Organization Type </a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Get-an-Organization-Type">Get an Organization Type </a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Create-an-Organization-Type">Create an Organization Type </a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Update-an-Organization-Type">Update an Organization Type </a></li>
 </ul></details>
 <details><summary>Tutorials</summary><ul>
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Tutorial:-List-Flexible-Asset-Types,-Paging-Example,-and-Accessing-Included-Items">Pagination</a></li>
