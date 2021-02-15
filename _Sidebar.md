@@ -1,12 +1,12 @@
-<details><summary>Countries</summary><ul>
-<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/List-Countries">List Countries</a></li>
-<li><a href=""https://github.com/jeremyhodge/itglue-openapi/wiki/Get-Country">Get a Country</a></li>
-</ul></details>
 <details><summary>Configuration Types</summary><ul>
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/List-Configuration-Types"> List Configuration Types </a></li>
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Get-a-Configuration-Type"> Get a Configuration Type </a></li>
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Create-a-Configuration-Type"> Create a Configuration Type </a></li>
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Update-a-Configuration-Type"> Update a Configuration Type </a></li>
+</ul></details>
+<details><summary>Countries</summary><ul>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/List-Countries">List Countries</a></li>
+<li><a href=""https://github.com/jeremyhodge/itglue-openapi/wiki/Get-Country">Get a Country</a></li>
 </ul></details>
 <details><summary> Domains </summary><ul>
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/List-Domains"> List Domains </a></li>
