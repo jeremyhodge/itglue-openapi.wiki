@@ -25,6 +25,8 @@
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Get-an-Organization">Get an Organization</a></li>
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Create-an-Organization">Create an Organization</a></li>
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Update-an-Organization">Update an Organization</a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Bulk-Update-Organizations">Bulk Update Organizations</a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Bulk-Delete-Organizations">Bulk Delete Organizations</a></li>
 </ul></details>
 <details><summary>Organization Statuses</summary><ul>
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/List-Organization-Statuses">List Organization Statuses</a></li>
