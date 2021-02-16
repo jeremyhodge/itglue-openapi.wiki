@@ -1,0 +1,1 @@
+![Working With Bulk Data Actions](https://github.com/jeremyhodge/itglue-openapi/blob/master/docs/assets/images/Tutorial_Working_with_Bulk_Data_Actions.png?raw=true)
