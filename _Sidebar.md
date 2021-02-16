@@ -43,4 +43,5 @@
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Tutorial:-List-Flexible-Asset-Types,-Paging-Example,-and-Accessing-Included-Items">Working with Expanded Results</a></li>
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Tutorial:-List-Flexible-Asset-Types,-Paging-Example,-and-Accessing-Included-Items">Performing a List Operation</a></li>
 <li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Tutorial:-Referencing-Outputs-between-Actions">Referencing Outputs between Actions</a></li>
+<li><a href="https://github.com/jeremyhodge/itglue-openapi/wiki/Tutorial:-Working-with-Bulk-Data-Actions">Working with Bulk Data Actions</a></li>
 </ul></details>
